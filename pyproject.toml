@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "nmn-research-data"
-version = "1.0.0"
+version = "1.1.0"
 description = "Open datasets on NMN (nicotinamide mononucleotide): published human trials and UK retail prices. Maintained by the RGENR8 Longevity Data Lab."
 readme = "README.md"
 license = "MIT AND CC-BY-4.0"

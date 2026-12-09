@@ -1,6 +1,6 @@
 [package]
 name = "nmn-data"
-version = "1.0.0"
+version = "1.1.0"
 edition = "2021"
 rust-version = "1.70"
 description = "Typed, embedded open datasets on NMN (nicotinamide mononucleotide): 25 published human trials and the UK NMN Price Index 2026, from the RGENR8 Longevity Data Lab."
